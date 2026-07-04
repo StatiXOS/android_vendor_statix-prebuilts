@@ -1,2 +1,1 @@
 apex/com.google.android.gmssystem.prodvic.apex filter=lfs diff=lfs merge=lfs -text
-apex/PrebuiltGmsCoreVic/PrebuiltGmsCoreVic.apk filter=lfs diff=lfs merge=lfs -text
